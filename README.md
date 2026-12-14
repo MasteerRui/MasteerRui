@@ -1,3 +1,5 @@
-<a href="https://www.ruiflorencio.dev">
-<img width="100%" src="https://www.ruiflorencio.dev/api/github-stats"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.ruiflorencio.dev/github-stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.ruiflorencio.dev/github-stats-light.svg">
+  <img alt="GitHub activity" src="https://cdn.ruiflorencio.dev/github-stats-dark.svg">
+</picture>
